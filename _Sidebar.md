@@ -5,7 +5,6 @@
 ### [[➡&#xfe0e; UI|Home]]
 
  1. [[Views|View]]
- 1. [[Templates]]
  1. [[Plugins]]
  1. [[Bindings]]
  1. [[Keyboard shortcuts|Keyboard-shortcuts]]

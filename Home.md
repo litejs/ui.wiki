@@ -68,9 +68,28 @@ footer
 
 </td></tr></table>
 
-### Views
+> [Type](https://developer.mozilla.org/en-US/docs/Web/CSS/Type_selectors),
+[class](https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors),
+[ID](https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors), and
+[attribute](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
+selectors, along with shorthand
+[pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)
+are supported.  
+[Child combinators](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_selectors)
+can be used, and omitting the tagName defaults to a div element.
 
-Views are nested and can be define routes.
+### Views and Routes
+
+Many developers believe that routing sucks,
+but it is actually one of the simplest aspects of single-page applications.
+
+Routings don't even deserve a separate chapter; they are merely parameters of Views.
+
+Views can be nested and have URL routing applied to it.
+
+If a view name begins with the `#` symbol,
+it is a container for other views and does not have its own route.
+Other views are accessible by their name.
 
 ```css
 /   An end-of-line comment starts with a slash
@@ -79,16 +98,27 @@ Views are nested and can be define routes.
 /╭──┤ ╭──┴──╮ ╭─────╼ parent view name, `#` is <body> by default
 %view #public #
 .app
-    h1 My cool app
+    h1 LiteJS app
     nav
         a[href="#home"] Home
+        span |
+        a[href="#user"] Users
+        span |
         a[href="#about"] About
     / Here will be the content
     %slot
     .footer Bye
 
+/        ╭──────────╼ name is also a public route
+/     ╭──┤ ╭─────┬──╼ parent view name
 %view home #public
 p Welcome to my page
+
+%view user #public
+p List of users..
+
+%view user/{userId} #public
+p User {params.userId}
 
 %view about #public
 p This is about
