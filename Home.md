@@ -89,6 +89,17 @@ Plugins begin with `%` in templates.
     - Accepts Level 1 URI Templates [RFC 6570][].
     - Views with name starting with `#` are containers without direct route.
 
+
+### Bindings
+
+Bindings begin with `;` in templates.
+
+ - **;cls [name], [state]** - Add/remove class based on state.
+ - **;txt: [content]** - Add plain text to element.
+
+Listener shorthand is `@`, `@click 'logout'` is equal to `on!'click','logout'`
+
+
 ### Views and Routes
 
 Many developers believe that routing sucks,
