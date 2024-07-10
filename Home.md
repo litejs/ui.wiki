@@ -70,16 +70,19 @@ footer
 
 ### Views
 
-Views are nested.
+Views are nested and can be define routes.
 
 ```css
-+/  An end-of-line comment starts with a slash
-+/  ╭─────────────────╼ plugin `%view` declares a new view
-+/  │    ╭────────────╼ name starting with `#` are without a route for structuce
-+/╭─┤ ╭──┴──╮ ╭───────╼ parent view name, `#` is <body>
+/   An end-of-line comment starts with a slash
+/   ╭───────────────╼ plugin `%view` declares a new view
+/   │    ╭──────────╼ name starting with `#` are without a route for structuce
+/╭──┤ ╭──┴──╮ ╭─────╼ parent view name, `#` is <body> by default
 %view #public #
 .app
     h1 My cool app
+    nav
+        a[href="#home"] Home
+        a[href="#about"] About
     / Here will be the content
     %slot
     .footer Bye
@@ -87,15 +90,15 @@ Views are nested.
 %view home #public
 p Welcome to my page
 
-%view home #public
-p This is me
-
-%start
+%view about #public
+p This is about
 ```
 
-## Example
+## Examples
 
- - Simplest example just some content  
-   https://github.com/litejs/ui/blob/main/test/example1.html
+ - Simplest example just some content
+   [source](/litejs/ui/blob/main/test/html/example1.html) | [live](https://litejs.github.io/ui/example1.html)
+ - Some routings 
+   [source](/litejs/ui/blob/main/test/html/example2.html) | [live](https://litejs.github.io/ui/example2.html)
 
 
