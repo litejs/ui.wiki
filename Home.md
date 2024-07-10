@@ -167,5 +167,7 @@ p This is about
    [source](/litejs/ui/blob/main/test/html/example1.html) | [live](https://litejs.github.io/ui/example1.html)
  - Some routings 
    [source](/litejs/ui/blob/main/test/html/example2.html) | [live](https://litejs.github.io/ui/example2.html)
+ - Full SVG Single-Page Application example
+   [source](/litejs/ui/blob/main/test/html/svg-example1.html) | [live](https://litejs.github.io/ui/svg-example1.html)
 
 
