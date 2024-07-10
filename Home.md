@@ -1,62 +1,69 @@
 [LiteJS]: https://github.com/litejs/litejs
 [UI]: https://github.com/litejs/ui
 [CLI]: https://github.com/litejs/cli
-[Quick-Start]: https://github.com/litejs/litejs/wiki/Quick-Start
-[size]: https://packagephobia.now.sh/badge?p=@litejs/ui
-[size-src]: https://packagephobia.now.sh/result?p=@litejs/ui
 
-[5]: https://badgen.net/badge/icon/Buy%20Me%20A%20Tea/orange?icon=kofi&label
-[6]: https://www.buymeacoffee.com/lauriro
+[1]: https://packagephobia.now.sh/badge?p=@litejs/ui
+[2]: https://packagephobia.now.sh/result?p=@litejs/ui
+[3]: https://badgen.net/badge/icon/Buy%20Me%20A%20Tea/orange?icon=kofi&label
+[4]: https://www.buymeacoffee.com/lauriro
 
 
-LiteJS UI &ndash; [![size][size]][size-src] [![Buy Me A Tea][5]][6]
+LiteJS UI &ndash; [![Size][1]][2] [![Buy Me A Tea][3]][4]
 =========
 
-> [LiteJS UI][UI] is part of [full-stack web framework][LiteJS],
-> that is split into three npm packages:
-> &nbsp;&nbsp;•&nbsp;[litejs][LiteJS]&nbsp;for&nbsp;backend&nbsp;•&nbsp;[@litejs/ui][UI]&nbsp;for&nbsp;UI&nbsp;•&nbsp;[@litejs/cli][CLI]&nbsp;command&nbsp;line&nbsp;tool.  
-> Build your first [LiteJS][] app with in 5 minute [Quick Start Guide][Quick-Start].
+LiteJS UI is an old-school framework for high-quality web UIs,
+used on heavy-traffic websites since 2006.
 
-In short - a UI consists of a presentation layer and a data layer.  
-&nbsp;&nbsp;• Presentation layer is a combination of templates, routed views, and bindings to tie presentation and data together.  
-&nbsp;&nbsp;• Data layer is a number of observable Arrays of observable Objects.
+ - Dependency-free, weighs around 20KB (+8KB polyfills for ancient browsers).
+ - Written in ES5, compatible with all browsers (including IE5.5).
+ - No transpiling/compiling/bundling headache, just write a working code.
+
+> It is part of [LiteJS][] full-stack web framework,
+that is split into three main packages:  
+&nbsp; • [litejs][LiteJS] for backend • [@litejs/ui][UI] for UI • [@litejs/cli][CLI] command line tool.
+
+In short — a UI has two layers: presentation and data.
+
+ - Presentation layer includes templates, routed views, and bindings to data layer.
+ - Data layer is a number of observable Arrays of observable Objects.
+
+Build your first [LiteJS][] app with in 5 minute [Quick Start Guide][Quick-Start].
 
 
 ## Presentation layer
 
-LiteJS have a DOM-aware template engine,
-that turns templates directly to DOM nodes.
+Developers abandoned XML for APIs long ago but still use it for UI code.  
+LiteJS uses indented CSS selectors for templates, making them familiar and efficient.
 
 
 ### Templates
 
-Templates use indented CSS selectors for syntax,
-making them familiar and efficient for developers.
+The DOM-aware template engine converts templates directly to DOM nodes,
+parsing and rendering them in the browser without backend compilation.
 
-They are parsed and rendered in the browser,
-removing the need for backend compilation.
-
-<table><tr><th>source: my.ui</th><th>becomes: my.html</th></tr><tr><td valign=top>
+<table><tr><th width="500px">source: my.ui</th><th width="500px">becomes: my.html</th></tr><tr><td valign=top>
 
 ```css
-a#123.link.bold[href="#link"] My link
-ul
-	li Item A
-	li Item B
-.footer>button:disabled[title="Click here"] My button
+h1 My list
+ul.green.star
+    li > a[href="#a"] Item A
+    li
+        a[href="#b"] Item B
+footer
+    button:disabled My button
 ```
 
 </td><td>
 
 ```html
-<a id="123" class="link bold" href="#link">My link</a>
-<ul>
-	<li>Item A</li>
-	<li>Item B</li>
+<h1>My list</h1>
+<ul class="green star">
+    <li><a href="#a">Item A</a></li>
+    <li><a href="#b">Item B</a></li>
 </ul>
-<div class="footer">
-	<button disabled title="Click here">My button</button>
-</div>
+<footer>
+    <button disabled>My button</button>
+</footer>
 ```
 
 </td></tr></table>
