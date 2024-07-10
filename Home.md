@@ -35,10 +35,25 @@ Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wi
 Developers abandoned XML for APIs long ago but still use it for UI code.  
 LiteJS uses indented CSS selectors for templates, making them familiar and efficient.
 
+The goal is to include all essentials so you can focus on your app, not the stack.
 
-### Templates
+ 1. [Templates](#1-templates).
+ 2. [Plugins](#2-plugins).
+ 3. [Bindings](#3-bindings).
+ 4. [Views and Routes](#4-views-and-routes).
 
-The DOM-aware template engine converts templates directly to DOM nodes,
+> + responsive design with breakpoints,
+keyboard events,
+touch gestures,
+translations,
+DOM quering (querySelector for IE5.5),
+50+ shims.
+
+### 1. Templates
+
+Template can contain all your code to be a single-file Single-Page Application (SPA).
+
+DOM-aware template engine converts templates directly to DOM nodes,
 parsing and rendering them in the browser without backend compilation.
 
 <table><tr><th width="500px">source: my.ui</th><th width="500px">becomes: my.html</th></tr><tr><td valign=top>
@@ -78,7 +93,7 @@ are supported.
 [Child combinators](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_selectors)
 can be used, and omitting the tagName defaults to a div element.
 
-### Plugins
+### 2. Plugins
 
 Plugins begin with `%` in templates.
 
@@ -90,7 +105,7 @@ Plugins begin with `%` in templates.
     - Views with name starting with `#` are containers without direct route.
 
 
-### Bindings
+### 3. Bindings
 
 Bindings begin with `;` in templates.
 
@@ -100,7 +115,7 @@ Bindings begin with `;` in templates.
 Listener shorthand is `@`, `@click 'logout'` is equal to `on!'click','logout'`
 
 
-### Views and Routes
+### 4. Views and Routes
 
 Many developers believe that routing sucks,
 but it is actually one of the simplest aspects of single-page applications.
