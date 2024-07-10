@@ -27,7 +27,7 @@ In short — a UI has two layers: presentation and data.
  - Presentation layer includes templates, routed views, and bindings to data layer.
  - Data layer is a number of observable Arrays of observable Objects.
 
-Build your first [LiteJS][] app with in 5 minute [Quick Start Guide][Quick-Start].
+Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wiki/Quick-Start) guide.
 
 
 ## Presentation layer
