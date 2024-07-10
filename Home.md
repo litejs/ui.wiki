@@ -78,6 +78,17 @@ are supported.
 [Child combinators](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_selectors)
 can be used, and omitting the tagName defaults to a div element.
 
+### Plugins
+
+Plugins begin with `%` in templates.
+
+ - **%def [route,...] [route|file,...]** - Define routes and required files for them.
+ - **%el [name]** - Create a new custom element.
+ - **%slot [name]** - A placeholder for content, name is optional.
+ - **%view [name] [parent]** - Organize views into a hierarchy with built-in router.
+    - Accepts Level 1 URI Templates [RFC 6570][].
+    - Views with name starting with `#` are containers without direct route.
+
 ### Views and Routes
 
 Many developers believe that routing sucks,
