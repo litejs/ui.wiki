@@ -97,7 +97,7 @@ can be used, and omitting the tagName defaults to a div element.
 
 Plugins begin with `%` in templates.
 
- - **%def [route,...] [route|file,...]** - Define routes and required files for them.
+ - **%def [route,...] [route|file,...]** - Define routes in other files and therid dependencies.
  - **%el [name]** - Create a new custom element.
  - **%slot [name]** - A placeholder for content, name is optional.
  - **%view [name] [parent]** - Organize views into a hierarchy with built-in router.
@@ -109,10 +109,11 @@ Plugins begin with `%` in templates.
 
 Bindings begin with `;` in templates.
 
- - **;cls [name], [state]** - Add/remove class based on state.
- - **;txt: [content]** - Add plain text to element.
+ - **;cls [className], [state]** - Add/remove class based on state.
+ - **;txt![content]** - Add plain text to element.
 
-Listener shorthand is `@`, `@click 'logout'` is equal to `on!'click','logout'`
+Listener shorthand `@click 'logout'` is equal to `on!'click','logout'`.  
+Binding with `!` after a name executes only once and does not update thereafter.
 
 
 ### 4. Views and Routes
