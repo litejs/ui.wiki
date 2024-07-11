@@ -42,7 +42,7 @@ The goal is to include all essentials so you can focus on your app, not the stac
  3. [Bindings](#3-bindings).
  4. [Views and Routes](#4-views-and-routes).
 
-> + responsive design with breakpoints,
+> ﹢ responsive design with breakpoints,
 keyboard events,
 touch gestures,
 translations,
@@ -112,7 +112,7 @@ Bindings begin with `;` in templates.
  - **;cls [className], [state]** - Add/remove class based on state.
  - **;txt![content]** - Add plain text to element.
 
-Listener shorthand `@click 'logout'` is equal to `on!'click','logout'`.  
+Listener shorthand `@click 'logout'` is equal to `;on!'click','logout'`.  
 Binding with `!` after a name executes only once and does not update thereafter.
 
 
