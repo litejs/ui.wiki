@@ -165,10 +165,10 @@ p This is about
 ## Examples
 
  - Simplest example just some content
-   [source](/litejs/ui/blob/main/test/html/example1.html) | [live](https://litejs.github.io/ui/example1.html)
+   [source](/litejs/ui/blob/main/test/html/simplest.html) | [live](https://litejs.github.io/ui/simplest.html)
  - Some routings 
-   [source](/litejs/ui/blob/main/test/html/example2.html) | [live](https://litejs.github.io/ui/example2.html)
+   [source](/litejs/ui/blob/main/test/html/routed.html) | [live](https://litejs.github.io/ui/routed.html)
  - Full SVG Single-Page Application example
-   [source](/litejs/ui/blob/main/test/html/svg-example1.html) | [live](https://litejs.github.io/ui/svg-example1.html)
+   [source](/litejs/ui/blob/main/test/html/svg-spa.html) | [live](https://litejs.github.io/ui/svg-spa.html)
 
 
