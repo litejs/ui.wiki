@@ -14,7 +14,7 @@ LiteJS UI &ndash; [![Size][1]][2] [![Buy Me A Tea][3]][4]
 LiteJS UI is an old-school framework for high-quality web UIs,
 used on heavy-traffic websites since 2006.
 
- - Dependency-free, weighs around 20KB (+8KB polyfills for ancient browsers).
+ - Dependency-free, weighs around 25KB (+8KB polyfills for old browsers).
  - Written in ES5, compatible with all browsers (including IE5.5).
  - No transpiling/compiling/bundling headache, just write a working code.
 
@@ -28,6 +28,18 @@ In short — a UI has two layers: presentation and data.
  - Data layer is a number of observable Arrays of observable Objects.
 
 Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wiki/Quick-Start) guide.
+
+
+## Examples
+
+We believe that most web applications shouldn't require more than 100KB of code for the total download.
+
+ - [Simplest example](https://litejs.github.io/ui/simplest.html) just some content -
+   [source](/litejs/ui/blob/main/test/html/simplest.html).
+ - [Built in routing](https://litejs.github.io/ui/routed.html) -
+   [source](/litejs/ui/blob/main/test/html/routed.html).
+ - [Full SVG Single-Page Application](https://litejs.github.io/ui/svg-spa.html) -
+   [source](/litejs/ui/blob/main/test/html/svg-spa.html).
 
 
 ## Presentation layer
@@ -162,13 +174,6 @@ p User {params.userId}
 p This is about
 ```
 
-## Examples
 
- - Simplest example just some content
-   [source](/litejs/ui/blob/main/test/html/simplest.html) | [live](https://litejs.github.io/ui/simplest.html)
- - Some routings 
-   [source](/litejs/ui/blob/main/test/html/routed.html) | [live](https://litejs.github.io/ui/routed.html)
- - Full SVG Single-Page Application example
-   [source](/litejs/ui/blob/main/test/html/svg-spa.html) | [live](https://litejs.github.io/ui/svg-spa.html)
 
 
