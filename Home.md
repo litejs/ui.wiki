@@ -32,7 +32,12 @@ Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wi
 
 ## Examples
 
-We believe that most web applications shouldn't require more than 100KB of code for the total download.
+We believe that most web applications shouldn't require more than 100KB of code (HTML+js+CSS) to download.
+
+> Statements of work, project proposals and design briefs
+should explicitly and repeatedly call out performance as a primary goal.  
+“The goal of this project is to create a stunning, flexible, lightning-fast experience…”  
+-- Brad Frost "[performance as design](https://bradfrost.com/blog/post/performance-as-design/)" 2013
 
  - [Simplest example](https://litejs.github.io/ui/simplest.html) just some content -
    [source](/litejs/ui/blob/main/test/html/simplest.html).
@@ -155,14 +160,20 @@ Other views are accessible by their name.
         a[href="#user"] Users
         span |
         a[href="#about"] About
-    / Here will be the content
+    / Default slot for content
     %slot
-    .footer Bye
+    .footer
+      dt Bye
+        dd
+          / Named slot for other content
+          %slot footer
 
 /        ╭──────────╼ name is also a public route
 /     ╭──┤ ╭─────┬──╼ parent view name
 %view home #public
 p Welcome to my page
+p This all will be in default slot
+dd[slot=footer] Something put to named slot
 
 %view user #public
 p List of users..
