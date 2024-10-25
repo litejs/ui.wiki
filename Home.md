@@ -14,7 +14,9 @@ LiteJS UI &ndash; [![Size][1]][2] [![Buy Me A Tea][3]][4]
 LiteJS UI is an old-school framework for high-quality web UIs,
 used on heavy-traffic websites since 2006.
 
- - Dependency-free, weighs around 25KB (+8KB polyfills for old browsers).
+ - Dependency-free, weighs around 25kB (+8kB polyfills for old browsers),
+   it has all the essentials features most web apps ever need.  
+   `For compression performance enthusiasts: 13kB gzipped, 11kB Brotli`
  - Written in ES5, compatible with all browsers (including IE5.5).
  - No transpiling/compiling/bundling headache, just write a working code.
 
@@ -32,11 +34,11 @@ Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wi
 
 ## Examples
 
-We believe that most web applications shouldn't require more than 100KB of code (HTML+js+CSS) to download.
+We believe that most web applications shouldn't require more than 100kB of code (HTML+js+CSS) to download.
 
 > Statements of work, project proposals and design briefs
 should explicitly and repeatedly call out performance as a primary goal.  
-“The goal of this project is to create a stunning, flexible, lightning-fast experience…”  
+"The goal of this project is to create a stunning, flexible, lightning-fast experience…"  
 -- Brad Frost "[performance as design](https://bradfrost.com/blog/post/performance-as-design/)" 2013
 
  - [Simplest example](https://litejs.github.io/ui/simplest.html) just some content -
@@ -52,19 +54,18 @@ should explicitly and repeatedly call out performance as a primary goal.
 Developers abandoned XML for APIs long ago but still use it for UI code.  
 LiteJS uses indented CSS selectors for templates, making them familiar and efficient.
 
-The goal is to include all essentials so you can focus on your app, not the stack.
+The goal is to include all the key essentials, so you can focus on your app, not the stack.
 
  1. [Templates](#1-templates).
  2. [Plugins](#2-plugins).
  3. [Bindings](#3-bindings).
- 4. [Views and Routes](#4-views-and-routes).
-
-> ﹢ responsive design with breakpoints,
-keyboard events,
-touch gestures,
-translations,
-DOM quering (querySelector for IE5.5),
-50+ shims.
+ 4. [Views and Routes](#4-views-and-routes).  
+    ﹢responsive design with breakpoints,
+    i18n with text/number formating,
+    keyboard handling,
+    touch gestures,
+    DOM quering (querySelector for IE5.5),
+    50+ shims.
 
 ### 1. Templates
 
@@ -78,9 +79,9 @@ parsing and rendering them in the browser without backend compilation.
 ```css
 h1 My list
 ul.green.star
-    li > a[href="#a"] Item A
     li
-        a[href="#b"] Item B
+        a[href="#a"] Item A
+    li > a[href="#b"] Item B
 footer
     button:disabled My button
 ```
@@ -106,7 +107,7 @@ footer
 [attribute](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
 selectors, along with shorthand
 [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)
-are supported.  
+are supported.
 [Child combinators](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_selectors)
 can be used, and omitting the tagName defaults to a div element.
 
