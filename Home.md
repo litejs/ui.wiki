@@ -15,21 +15,24 @@ LiteJS UI is an old-school framework for high-quality web UIs,
 used on heavy-traffic websites since 2006.
 
  - Dependency-free, weighs around 25kB (+8kB polyfills for old browsers),
-   it has all the essentials features most web apps ever need.  
+   it has all the essentials features that most web apps ever need.  
    `For compression performance enthusiasts: 13kB gzipped, 11kB Brotli`
  - Written in ES5, compatible with all browsers (including IE5.5).
- - No transpiling/compiling/bundling headache, just write a working code.
+ - No transpiling/compiling/bundling headaches,
+   write working code directly and see it run without any extra steps.
 
 > It is part of [LiteJS][] full-stack web framework,
 that is split into three main packages:  
-&nbsp; • [litejs][LiteJS] for backend • [@litejs/ui][UI] for UI • [@litejs/cli][CLI] command line tool.
+&nbsp; • [litejs][LiteJS] for server • [@litejs/ui][UI] for UI • [@litejs/cli][CLI] command line tool.
+
+Build your first [LiteJS][] full-stack app with in 5 minute [Quick Start](/litejs/litejs/wiki/Quick-Start) guide.  
+For building only the UI, continue reading below.
 
 In short — a UI has two layers: presentation and data.
 
  - Presentation layer includes templates, routed views, and bindings to data layer.
  - Data layer is a number of observable Arrays of observable Objects.
 
-Build your first [LiteJS][] app with in 5 minute [Quick Start](/litejs/litejs/wiki/Quick-Start) guide.
 
 
 ## Examples
