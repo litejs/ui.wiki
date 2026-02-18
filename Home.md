@@ -57,6 +57,8 @@ should explicitly and repeatedly call out performance as a primary goal.
 Developers abandoned XML for APIs long ago but still use it for UI code.  
 LiteJS uses indented CSS selectors for templates, making them familiar and efficient.
 
+LiteJS uses declarative templates to dramatically reduce the amount of custom JavaScript that most web applications will need to write.
+
 The goal is to include all the key essentials, so you can focus on your app, not the stack.
 
  1. [Templates](#1-templates).

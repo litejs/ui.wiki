@@ -4,7 +4,8 @@
 
 ### [[➡&#xfe0e; UI|Home]]
 
- 1. [[Keyboard shortcuts|Keyboard-shortcuts]]
+ 1. [[View]]
+ 3. [[Keyboard shortcuts|Keyboard-shortcuts]]
 
 ### [Command line tool](https://github.com/litejs/cli/wiki)
 
